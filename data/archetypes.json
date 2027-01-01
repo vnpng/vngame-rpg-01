@@ -1,0 +1,641 @@
+{
+  "hero": {
+    "id": "hero",
+    "name": "阿铁",
+    "team": "squad",
+    "faction_label": "缝补者",
+    "role": "combat",
+    "ai_style": "player",
+    "level": 1,
+    "attrs": {
+      "strength": 6,
+      "agility": 6,
+      "perception": 6,
+      "engineering": 6
+    },
+    "body": {
+      "head": "part_flesh_head",
+      "torso": "part_flesh_torso",
+      "left_arm": "part_flesh_left_arm",
+      "right_arm": "part_scrap_right_arm",
+      "left_leg": "part_flesh_left_leg",
+      "right_leg": "part_flesh_right_leg",
+      "core": "part_flesh_core"
+    },
+    "weapon": "wrench",
+    "inventory": {
+      "pistol": 1,
+      "ammo": 40,
+      "med_gel": 3,
+      "repair_kit": 2,
+      "ration": 2,
+      "part_scrap_left_arm": 1
+    },
+    "xp": 0,
+    "sight": 520.0,
+    "target_bias": {},
+    "has_capacitor": true,
+    "can_flee": false,
+    "scale": 1.0,
+    "accent_color": [
+      0.31,
+      0.82,
+      0.77
+    ],
+    "loot_tier": 2
+  },
+  "companion_alan": {
+    "id": "companion_alan",
+    "name": "阿岚",
+    "team": "civilian",
+    "faction_label": "自由枪手",
+    "role": "recruitable",
+    "ai_style": "recruitable",
+    "level": 2,
+    "attrs": {
+      "strength": 4,
+      "agility": 7,
+      "perception": 8,
+      "engineering": 4
+    },
+    "body": {
+      "head": "part_agile_head",
+      "torso": "part_flesh_torso",
+      "left_arm": "part_scrap_left_arm",
+      "right_arm": "part_scrap_right_arm",
+      "left_leg": "part_agile_left_leg",
+      "right_leg": "part_agile_right_leg",
+      "core": "part_flesh_core"
+    },
+    "weapon": "pistol",
+    "inventory": {
+      "ammo": 70,
+      "med_gel": 2,
+      "repair_kit": 1
+    },
+    "xp": 28,
+    "sight": 540.0,
+    "target_bias": {
+      "left_leg": 1.3,
+      "right_leg": 1.3
+    },
+    "has_capacitor": true,
+    "can_flee": true,
+    "recruit_cost": 0,
+    "scale": 0.98,
+    "accent_color": [
+      0.36,
+      0.76,
+      0.92
+    ],
+    "loot_tier": 2
+  },
+  "companion_anvil": {
+    "id": "companion_anvil",
+    "name": "铁砧",
+    "team": "civilian",
+    "faction_label": "重装工匠",
+    "role": "recruitable",
+    "ai_style": "recruitable",
+    "level": 3,
+    "attrs": {
+      "strength": 9,
+      "agility": 4,
+      "perception": 4,
+      "engineering": 6
+    },
+    "body": {
+      "head": "part_scrap_head",
+      "torso": "part_scrap_torso",
+      "left_arm": "part_industrial_left_arm",
+      "right_arm": "part_scrap_right_arm",
+      "left_leg": "part_scrap_left_leg",
+      "right_leg": "part_scrap_right_leg",
+      "core": "part_scrap_core"
+    },
+    "weapon": "heavy_hammer",
+    "inventory": {
+      "repair_kit": 2,
+      "ration": 1
+    },
+    "xp": 32,
+    "sight": 480.0,
+    "target_bias": {
+      "torso": 1.5
+    },
+    "has_capacitor": true,
+    "can_flee": false,
+    "recruit_cost": 40,
+    "scale": 1.12,
+    "accent_color": [
+      0.92,
+      0.62,
+      0.28
+    ],
+    "loot_tier": 3
+  },
+  "companion_lingqi": {
+    "id": "companion_lingqi",
+    "name": "零柒",
+    "team": "civilian",
+    "faction_label": "迷途斥候",
+    "role": "recruitable",
+    "ai_style": "recruitable",
+    "level": 3,
+    "attrs": {
+      "strength": 4,
+      "agility": 8,
+      "perception": 7,
+      "engineering": 5
+    },
+    "body": {
+      "head": "part_scrap_head",
+      "torso": "part_flesh_torso",
+      "left_arm": "part_flesh_left_arm",
+      "right_arm": "part_scrap_right_arm",
+      "left_leg": "part_flesh_left_leg",
+      "right_leg": "part_agile_right_leg",
+      "core": "part_flesh_core"
+    },
+    "weapon": "pistol",
+    "inventory": {
+      "ammo": 35,
+      "med_gel": 1
+    },
+    "xp": 32,
+    "sight": 560.0,
+    "target_bias": {
+      "head": 1.3
+    },
+    "has_capacitor": true,
+    "can_flee": true,
+    "recruit_cost": 0,
+    "scale": 0.95,
+    "accent_color": [
+      0.75,
+      0.65,
+      0.95
+    ],
+    "loot_tier": 2
+  },
+  "merchant": {
+    "id": "merchant",
+    "name": "老铁",
+    "team": "civilian",
+    "faction_label": "缝补站商人",
+    "role": "merchant",
+    "ai_style": "merchant",
+    "level": 4,
+    "attrs": {
+      "strength": 6,
+      "agility": 4,
+      "perception": 6,
+      "engineering": 8
+    },
+    "body": {
+      "head": "part_scrap_head",
+      "torso": "part_scrap_torso",
+      "left_arm": "part_scrap_left_arm",
+      "right_arm": "part_scrap_right_arm",
+      "left_leg": "part_scrap_left_leg",
+      "right_leg": "part_scrap_right_leg",
+      "core": "part_scrap_core"
+    },
+    "weapon": "fists",
+    "inventory": {},
+    "xp": 0,
+    "sight": 450.0,
+    "target_bias": {},
+    "has_capacitor": true,
+    "can_flee": false,
+    "scale": 1.04,
+    "accent_color": [
+      0.95,
+      0.78,
+      0.3
+    ],
+    "loot_tier": 2
+  },
+  "doctor": {
+    "id": "doctor",
+    "name": "白芷",
+    "team": "civilian",
+    "faction_label": "缝补站医生",
+    "role": "doctor",
+    "ai_style": "doctor",
+    "level": 4,
+    "attrs": {
+      "strength": 4,
+      "agility": 5,
+      "perception": 8,
+      "engineering": 8
+    },
+    "body": {
+      "head": "part_agile_head",
+      "torso": "part_flesh_torso",
+      "left_arm": "part_scrap_left_arm",
+      "right_arm": "part_flesh_right_arm",
+      "left_leg": "part_flesh_left_leg",
+      "right_leg": "part_flesh_right_leg",
+      "core": "part_scrap_core"
+    },
+    "weapon": "surgical_saw",
+    "inventory": {},
+    "xp": 0,
+    "sight": 450.0,
+    "target_bias": {},
+    "has_capacitor": true,
+    "can_flee": false,
+    "scale": 0.98,
+    "accent_color": [
+      0.45,
+      0.92,
+      0.7
+    ],
+    "loot_tier": 2
+  },
+  "scavenger": {
+    "id": "scavenger",
+    "name": "拾荒暴徒",
+    "team": "bandit",
+    "faction_label": "拾荒匪帮",
+    "role": "combat",
+    "ai_style": "melee",
+    "level": 1,
+    "attrs": {
+      "strength": 5,
+      "agility": 4,
+      "perception": 4,
+      "engineering": 1
+    },
+    "body": {
+      "head": "part_flesh_head",
+      "torso": "part_flesh_torso",
+      "left_arm": "part_flesh_left_arm",
+      "right_arm": "part_scrap_right_arm",
+      "left_leg": "part_flesh_left_leg",
+      "right_leg": "part_flesh_right_leg",
+      "core": "part_flesh_core"
+    },
+    "weapon": "wrench",
+    "inventory": {},
+    "xp": 26,
+    "sight": 465.0,
+    "target_bias": {
+      "torso": 1.4
+    },
+    "has_capacitor": false,
+    "can_flee": true,
+    "scale": 1.0,
+    "accent_color": [
+      0.88,
+      0.35,
+      0.28
+    ],
+    "loot_tier": 1
+  },
+  "knifer": {
+    "id": "knifer",
+    "name": "快刀游匪",
+    "team": "bandit",
+    "faction_label": "赤锈帮",
+    "role": "combat",
+    "ai_style": "rusher",
+    "level": 2,
+    "attrs": {
+      "strength": 6,
+      "agility": 7,
+      "perception": 4,
+      "engineering": 1
+    },
+    "body": {
+      "head": "part_flesh_head",
+      "torso": "part_flesh_torso",
+      "left_arm": "part_scrap_left_arm",
+      "right_arm": "part_scrap_right_arm",
+      "left_leg": "part_scrap_left_leg",
+      "right_leg": "part_scrap_right_leg",
+      "core": "part_flesh_core"
+    },
+    "weapon": "machete",
+    "inventory": {},
+    "xp": 32,
+    "sight": 500.0,
+    "target_bias": {
+      "left_leg": 1.4,
+      "right_leg": 1.4
+    },
+    "has_capacitor": false,
+    "can_flee": true,
+    "scale": 0.96,
+    "accent_color": [
+      0.92,
+      0.3,
+      0.22
+    ],
+    "loot_tier": 1
+  },
+  "gunner": {
+    "id": "gunner",
+    "name": "铆钉枪手",
+    "team": "bandit",
+    "faction_label": "赤锈帮",
+    "role": "combat",
+    "ai_style": "gunner",
+    "level": 2,
+    "attrs": {
+      "strength": 4,
+      "agility": 5,
+      "perception": 7,
+      "engineering": 2
+    },
+    "body": {
+      "head": "part_flesh_head",
+      "torso": "part_scrap_torso",
+      "left_arm": "part_scrap_left_arm",
+      "right_arm": "part_scrap_right_arm",
+      "left_leg": "part_flesh_left_leg",
+      "right_leg": "part_flesh_right_leg",
+      "core": "part_flesh_core"
+    },
+    "weapon": "pistol",
+    "inventory": {
+      "ammo": 80
+    },
+    "xp": 38,
+    "sight": 485.0,
+    "target_bias": {
+      "right_arm": 1.3,
+      "torso": 1.3
+    },
+    "has_capacitor": false,
+    "can_flee": true,
+    "scale": 1.0,
+    "accent_color": [
+      0.9,
+      0.42,
+      0.25
+    ],
+    "loot_tier": 1
+  },
+  "hunter": {
+    "id": "hunter",
+    "name": "荒原猎手",
+    "team": "bandit",
+    "faction_label": "荒原猎团",
+    "role": "combat",
+    "ai_style": "sniper",
+    "level": 3,
+    "attrs": {
+      "strength": 4,
+      "agility": 6,
+      "perception": 9,
+      "engineering": 2
+    },
+    "body": {
+      "head": "part_agile_head",
+      "torso": "part_flesh_torso",
+      "left_arm": "part_scrap_left_arm",
+      "right_arm": "part_scrap_right_arm",
+      "left_leg": "part_agile_left_leg",
+      "right_leg": "part_agile_right_leg",
+      "core": "part_scrap_core"
+    },
+    "weapon": "rifle",
+    "inventory": {
+      "ammo": 60,
+      "med_gel": 1
+    },
+    "xp": 48,
+    "sight": 580.0,
+    "target_bias": {
+      "left_leg": 1.6,
+      "right_leg": 1.6,
+      "head": 1.3
+    },
+    "has_capacitor": false,
+    "can_flee": true,
+    "scale": 0.98,
+    "accent_color": [
+      0.78,
+      0.36,
+      0.52
+    ],
+    "loot_tier": 2
+  },
+  "brute": {
+    "id": "brute",
+    "name": "重甲镇压者",
+    "team": "bandit",
+    "faction_label": "赤锈帮",
+    "role": "combat",
+    "ai_style": "tank",
+    "level": 4,
+    "attrs": {
+      "strength": 8,
+      "agility": 3,
+      "perception": 5,
+      "engineering": 2
+    },
+    "body": {
+      "head": "part_industrial_head",
+      "torso": "part_industrial_torso",
+      "left_arm": "part_industrial_left_arm",
+      "right_arm": "part_industrial_right_arm",
+      "left_leg": "part_scrap_left_leg",
+      "right_leg": "part_scrap_right_leg",
+      "core": "part_scrap_core"
+    },
+    "weapon": "shotgun",
+    "inventory": {
+      "ammo": 40,
+      "repair_kit": 1
+    },
+    "xp": 65,
+    "sight": 500.0,
+    "target_bias": {
+      "torso": 1.5
+    },
+    "has_capacitor": false,
+    "can_flee": false,
+    "scale": 1.18,
+    "accent_color": [
+      0.84,
+      0.24,
+      0.22
+    ],
+    "loot_tier": 3
+  },
+  "surgeon": {
+    "id": "surgeon",
+    "name": "叛变医官",
+    "team": "hospital",
+    "faction_label": "装配医院",
+    "role": "combat",
+    "ai_style": "support",
+    "level": 4,
+    "attrs": {
+      "strength": 4,
+      "agility": 6,
+      "perception": 8,
+      "engineering": 8
+    },
+    "body": {
+      "head": "part_agile_head",
+      "torso": "part_scrap_torso",
+      "left_arm": "part_scrap_left_arm",
+      "right_arm": "part_scrap_right_arm",
+      "left_leg": "part_agile_left_leg",
+      "right_leg": "part_agile_right_leg",
+      "core": "part_scrap_core"
+    },
+    "weapon": "arc_gun",
+    "inventory": {
+      "ammo": 50,
+      "repair_kit": 2
+    },
+    "xp": 58,
+    "sight": 540.0,
+    "target_bias": {
+      "left_arm": 1.7,
+      "right_arm": 1.7
+    },
+    "has_capacitor": false,
+    "can_flee": true,
+    "scale": 1.0,
+    "accent_color": [
+      0.75,
+      0.35,
+      0.88
+    ],
+    "loot_tier": 3
+  },
+  "enforcer": {
+    "id": "enforcer",
+    "name": "医院重装卫兵",
+    "team": "hospital",
+    "faction_label": "装配医院",
+    "role": "combat",
+    "ai_style": "tank",
+    "level": 4,
+    "attrs": {
+      "strength": 7,
+      "agility": 4,
+      "perception": 7,
+      "engineering": 4
+    },
+    "body": {
+      "head": "part_industrial_head",
+      "torso": "part_industrial_torso",
+      "left_arm": "part_industrial_left_arm",
+      "right_arm": "part_industrial_right_arm",
+      "left_leg": "part_industrial_left_leg",
+      "right_leg": "part_industrial_right_leg",
+      "core": "part_scrap_core"
+    },
+    "weapon": "arc_gun",
+    "inventory": {
+      "ammo": 60,
+      "repair_kit": 1
+    },
+    "xp": 72,
+    "sight": 540.0,
+    "target_bias": {
+      "torso": 1.3
+    },
+    "has_capacitor": false,
+    "can_flee": false,
+    "scale": 1.15,
+    "accent_color": [
+      0.45,
+      0.58,
+      0.95
+    ],
+    "loot_tier": 3
+  },
+  "captain": {
+    "id": "captain",
+    "name": "赤锈队长",
+    "team": "bandit",
+    "faction_label": "赤锈营地统领",
+    "role": "boss",
+    "ai_style": "captain",
+    "level": 5,
+    "attrs": {
+      "strength": 7,
+      "agility": 5,
+      "perception": 8,
+      "engineering": 4
+    },
+    "body": {
+      "head": "part_industrial_head",
+      "torso": "part_industrial_torso",
+      "left_arm": "part_industrial_left_arm",
+      "right_arm": "part_industrial_right_arm",
+      "left_leg": "part_scrap_left_leg",
+      "right_leg": "part_scrap_right_leg",
+      "core": "part_scrap_core"
+    },
+    "weapon": "rifle",
+    "inventory": {
+      "ammo": 90,
+      "med_gel": 2,
+      "repair_kit": 2
+    },
+    "xp": 180,
+    "sight": 560.0,
+    "target_bias": {
+      "torso": 1.4
+    },
+    "has_capacitor": false,
+    "can_flee": false,
+    "scale": 1.22,
+    "accent_color": [
+      1.0,
+      0.25,
+      0.2
+    ],
+    "loot_tier": 4
+  },
+  "boss": {
+    "id": "boss",
+    "name": "装配监工·赫菲",
+    "team": "hospital",
+    "faction_label": "装配医院主宰",
+    "role": "boss",
+    "ai_style": "boss",
+    "level": 8,
+    "attrs": {
+      "strength": 9,
+      "agility": 6,
+      "perception": 10,
+      "engineering": 9
+    },
+    "body": {
+      "head": "part_industrial_head",
+      "torso": "part_proto_torso",
+      "left_arm": "part_industrial_left_arm",
+      "right_arm": "part_industrial_right_arm",
+      "left_leg": "part_industrial_left_leg",
+      "right_leg": "part_industrial_right_leg",
+      "core": "part_proto_core"
+    },
+    "weapon": "boss_cannon",
+    "inventory": {},
+    "xp": 600,
+    "sight": 640.0,
+    "target_bias": {
+      "torso": 1.2,
+      "right_arm": 1.1
+    },
+    "has_capacitor": false,
+    "can_flee": false,
+    "scale": 1.45,
+    "accent_color": [
+      0.92,
+      0.25,
+      0.72
+    ],
+    "loot_tier": 4
+  }
+}

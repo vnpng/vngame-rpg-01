@@ -1,0 +1,491 @@
+{
+  "kenney_packs": [
+    {
+      "slug": "sci-fi-rts",
+      "url": "https://kenney.nl/assets/sci-fi-rts",
+      "license": "CC0 1.0"
+    },
+    {
+      "slug": "ui-pack",
+      "url": "https://kenney.nl/assets/ui-pack",
+      "license": "CC0 1.0"
+    },
+    {
+      "slug": "sci-fi-sounds",
+      "url": "https://kenney.nl/assets/sci-fi-sounds",
+      "license": "CC0 1.0"
+    },
+    {
+      "slug": "rpg-audio",
+      "url": "https://kenney.nl/assets/rpg-audio",
+      "license": "CC0 1.0"
+    },
+    {
+      "slug": "impact-sounds",
+      "url": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0 1.0"
+    },
+    {
+      "slug": "ui-audio",
+      "url": "https://kenney.nl/assets/ui-audio",
+      "license": "CC0 1.0"
+    }
+  ],
+  "files": {
+    "assets/textures/props/env_01.png": {
+      "sha256": "74fbc640450d2bc442210cfea6aeea4db19174d250fb5888a18d29ea76e9cb47",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_01.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_02.png": {
+      "sha256": "5a6b3e8b4f24f39312203c133434ad5280979fec30227131f51329513e4278d6",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_02.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_03.png": {
+      "sha256": "804b65c97231e2b797b5514dc0dd03332c06644013bf44e1c07c6161cdb9f9c5",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_03.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_04.png": {
+      "sha256": "e8bdbe70785d5c322c24d4a473a658ec1580e65549b7feead50f7c25bc57a197",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_04.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_05.png": {
+      "sha256": "9251dd501dd89f91abec47b03c59950928945bd842f5bf7bd39b64cee797507e",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_05.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_06.png": {
+      "sha256": "7ab6804d840e1b25cfa4ffb4a0183cfd8f9486fc9683b077f058e428e2f7afef",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_06.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_07.png": {
+      "sha256": "43e3e434696e29ba2d3ae883804e53941f0ce1d64bb2cc62e8f7e5e8ccb46b5f",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_07.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_08.png": {
+      "sha256": "98ffe6e3f210afe51d2746915c74c44398bccc215219a7143993069a88e08bbb",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_08.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_09.png": {
+      "sha256": "2740dd8fed684d5a367e376ef65d3badd452cbf6c77703bb7e185c2ffd8442df",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_09.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_10.png": {
+      "sha256": "824544ed21f031859e7870edb705696719d4df51a4f93467cb45a9448b61ffca",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_10.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_11.png": {
+      "sha256": "f0f74dd392c875659ae92593d7b8e8224d949c421e127b37966181d04a049c25",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_11.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_12.png": {
+      "sha256": "79cbfb55d13262f844712ff5d814a8e2a3b4c3f22b717fd400614f52a946d8a9",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_12.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_13.png": {
+      "sha256": "d7da7481a62654390cf77022166a2aa6fef68858e0dbd104315df97ff58aa676",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_13.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_14.png": {
+      "sha256": "2c0e233a0ffba0e404c7c0cf79e29551fa025eab346f80f11c0ca6a8dbc0fb25",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_14.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_15.png": {
+      "sha256": "fc47ef2a26ebc8b6196f9c761b53878910a08057cc7fe4a7a781a1079b3d9ff8",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_15.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_16.png": {
+      "sha256": "a888d6cfd68caa2c2b1bba268624eb35b3c0cd365ccf2629d055a4283473ba92",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_16.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_17.png": {
+      "sha256": "91941e5c8a1265ccc67b222771bfbdf245036bb1612a53c6a6a4add182051021",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_17.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_18.png": {
+      "sha256": "43314f2ade09da68f10c2a77957b2896bca6a141bb149b94017a78459340278f",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_18.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_19.png": {
+      "sha256": "695a427af2d1d15c11343580b5ce060ed704d6a5a9efca70fb37acf519793e4c",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_19.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/env_20.png": {
+      "sha256": "26950bed34992e220e399510249cf2f075ccfa21f35e80a75ef28b584b85179a",
+      "source": "Kenney RTS Pack Sci-Fi / scifiEnvironment_20.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_01.png": {
+      "sha256": "01111b9bdf0219238bfac4f7989dcd1ffec0af360bec24f83a362abdec6b4d45",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_01.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_02.png": {
+      "sha256": "b21bd6bf1799cb5fc2bfb05a44caa8847f1589dddf59b4c0ec297e0b0943cf5d",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_02.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_03.png": {
+      "sha256": "100b0fe2c92e40b892f6d496c00f04cd4b2d52d44afe1f35703bafafc673a9f6",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_03.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_04.png": {
+      "sha256": "4b62437fa639394f86232e91d64d2e7baa32b3eed2a712bcb5e809e4ff18be83",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_04.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_05.png": {
+      "sha256": "6db67b4c4bdbb62353ae915adeb694ba45853f0176149cc187a00df33c831919",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_05.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_06.png": {
+      "sha256": "53af8493a3c2b83c2fcf7cb57519713a7d7140cb5958426fa1976a553b685c9f",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_06.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_07.png": {
+      "sha256": "70b4e741cc9fa7f2c81c01d1fa096962a0bcf8abe3f1155d954c88a79cdf7338",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_07.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_08.png": {
+      "sha256": "cf061ec0fbef63c86fecd3b0b4a38e62cc76b239d7736892ac27adeb81326974",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_08.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_09.png": {
+      "sha256": "ce49d476c89b3e123a990808646be6f6b840ac1ca841ddb81d605f03bec8b364",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_09.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_10.png": {
+      "sha256": "c8bc3194729985606fbd005e96f0ea35f35b726b5d8c2a0d7a3fc4586237def3",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_10.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_11.png": {
+      "sha256": "6fac1a639b2778b6392240c8203a7f0c845183f07eb6fa603153cc9b372145c2",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_11.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_12.png": {
+      "sha256": "e7dc4e824b192f3475094389fea7ec5036c109b4c1143d115da4c6367081cbba",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_12.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_13.png": {
+      "sha256": "aecdcfe20a2ebb11bd2da12100590cbe889f9521469b28c07966c8d58d8babe6",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_13.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_14.png": {
+      "sha256": "4e3c0dd9eea8fd3a0e5c76206b804eeb9b405644197b5efc279e1d396329d156",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_14.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_15.png": {
+      "sha256": "68df54df96c1bdb26b1f107570071f27bba12873f66a0f5f8e561ed46c17ee16",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_15.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/structure_16.png": {
+      "sha256": "a643622b6f190883c2e4f90918b50ce9daa335a97b6a9ce33370ad6e43316635",
+      "source": "Kenney RTS Pack Sci-Fi / scifiStructure_16.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_01.png": {
+      "sha256": "5021957ab417f3e5f5b2241f0db39eb4edc77fdbefdc82b1878b5faef12a5281",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_01.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_02.png": {
+      "sha256": "b2eed81b3e850e771749416c8589037ada67069144b2518b3d04312fb0777428",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_02.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_03.png": {
+      "sha256": "c34753449437be6c99e63b205864ce91bfabe3e4c11800744cbb62a29172073b",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_03.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_04.png": {
+      "sha256": "04079ab566355e8cb69acd67bb68f8d7dc24ac3ea73b9ef1dd1650c05d04b11c",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_04.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_05.png": {
+      "sha256": "e50df1673326d12906bf66959cc49e144da27095d8a53cae0560c32e19898f7e",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_05.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_06.png": {
+      "sha256": "99bf2d98e7c03e005ba874366f5e79ddfbc820eefdb22366553dbb9f5b0b6473",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_06.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_07.png": {
+      "sha256": "b52407c954d88c799d351f538b306e58963801fdaf945caef8d711fbc18aad67",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_07.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_08.png": {
+      "sha256": "89827b639b6426f261eaf0369d0aebd4b89b924d36abc7aab3dd8d62b13eafa3",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_08.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_09.png": {
+      "sha256": "835008aa865dcb2fb4e674d2dd1e6f33907f39e69c85ceed1ffe44b03680b712",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_09.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_10.png": {
+      "sha256": "f456c127208fb925b9bce0a6c66a999b15d92eefc38586fa64d39e28ed5bdf5b",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_10.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_11.png": {
+      "sha256": "f9591b7a0d8c2b761e22cae377cb8653d3189063e3a030757511d83f72df97ff",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_11.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_12.png": {
+      "sha256": "c995f68ed5501698cf8b60a63c6632b0a7c2f696891cb9f79ffdd5bd96b82fa4",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_12.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_13.png": {
+      "sha256": "15c43085ede9cc77682124e054155e7442324b3a5dbb8e225f7921a7bb792baf",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_13.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_14.png": {
+      "sha256": "07edb04011eadac10e454685424a34c4bfb815c96a30b59f9358431a7edf1970",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_14.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_15.png": {
+      "sha256": "91b00a41033c40dcab82f3b9653676968003a2b5a29ab45b2149ecf29ee2fe5c",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_15.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_16.png": {
+      "sha256": "c26445a9149f90e99b2e1f5c0ed57ce07d530bdd0bbefbfa920c4ff48a37a0b8",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_16.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_17.png": {
+      "sha256": "742f2ebd8f46ab8d720a488ac5c3a6abf0050bc71318392d23472aaa8c35ac86",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_17.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_18.png": {
+      "sha256": "83aac6fde5cf2642b34ad593a0976406a2347c61db19898bf138fbb58a8386ff",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_18.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_19.png": {
+      "sha256": "d313fc7e600d2644b92f31885cb97798e1b21eb9daf67ce8376666aa96025d6f",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_19.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_20.png": {
+      "sha256": "aa64c303fc98b0d94fa09d32f67f018b52b55f3c3b66b7eb24833a04bef03a83",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_20.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_21.png": {
+      "sha256": "28768a69815188d9a671135d5c9049f49fb71283c67d452f8a70bb338f415b7c",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_21.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_22.png": {
+      "sha256": "d4223c15c7a3414c4544d2fe042f6bc38583ea38205d6282fe2bce0573af2694",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_22.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_23.png": {
+      "sha256": "74ff7f8c6d6b667c4ce83d5527cabeef32e9ef811e1d5e50b7bec13063762659",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_23.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/props/tile_24.png": {
+      "sha256": "9251630270620eb9d80911bb8bcd9fa851e525e5bb4900c23c9e3b63272c0e7f",
+      "source": "Kenney RTS Pack Sci-Fi / scifiTile_24.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/wrench.png": {
+      "sha256": "024ffc10111b23b5f3fcf820cbb1959942cbfe54a4466141d7d6a8df1fa21db2",
+      "source": "Kenney Game Icons / wrench.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/target.png": {
+      "sha256": "afd40325569fa91bfc690856dc4c70901bbd7c2e27dedc9fe3847258c61bbc81",
+      "source": "Kenney Game Icons / target.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/warning.png": {
+      "sha256": "dcd64b5bbf8073c222581e7da1ce74ad29d64762345ff5825300b823b3fba8f5",
+      "source": "Kenney Game Icons / warning.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/stop.png": {
+      "sha256": "ece2ec1c88bc7af9bab9e50bb614b8c25307d0862eb069b1a316331d4f14c988",
+      "source": "Kenney Game Icons / stop.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/play.png": {
+      "sha256": "f6263f9857aaeb0fe0facf9046815069bb4403459703999832a2a2c67006877b",
+      "source": "Kenney Game Icons / massiveMultiplayer.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/zoom_in.png": {
+      "sha256": "249d5efc862ff82e61315dd1f776432ee588aeaf16f87019d176255ba4f5cbf6",
+      "source": "Kenney Game Icons / zoomIn.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/zoom_out.png": {
+      "sha256": "a5304aa80ab12e4319599799f67c088f4b6adc270dc77fee8b2ec18ee85d91a0",
+      "source": "Kenney Game Icons / zoomOut.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/unlock.png": {
+      "sha256": "fd9e8d852f72f9c315eadf3448515bbfba229ec6ded636f647855f5317da6a80",
+      "source": "Kenney Game Icons / unlocked.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/lock.png": {
+      "sha256": "b83e9f3d17e94a054fa0add775e89eb6973052dca9185a4b5fface1d14cf9cd1",
+      "source": "Kenney Game Icons / locked.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/star.png": {
+      "sha256": "881181f5dc75bcadb854ce3a37885b172f3e6a5c382ae1d177b8edf1e5b42e91",
+      "source": "Kenney Game Icons / buttonStart.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/trophy.png": {
+      "sha256": "9525a3a01eb4ffddbb1c6dd9444ffa20876d18843d7ddd44e6c80d28744e8714",
+      "source": "Kenney Game Icons / trophy.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/trash.png": {
+      "sha256": "a66c81acb0e37481f187b444beb24307826638d35934169a4cb3229fb0d5beca",
+      "source": "Kenney Game Icons / trashcan.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/save.png": {
+      "sha256": "a8204ded82d12288c3510c8e0c0033e04f26958ef31aba3087f67288e3e1a7ed",
+      "source": "Kenney Game Icons / save.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/unit.png": {
+      "sha256": "daa4f85635eff03529b9659afb27f774dca9eff0105026ee384446eeefa834b9",
+      "source": "Kenney Game Icons / singleplayer.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/bolt.png": {
+      "sha256": "afb30d057282be0d610e789d1dcc156a91b2f1f2d31e412041c6652ec36a8153",
+      "source": "Kenney Game Icons / power.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/check.png": {
+      "sha256": "00e3025322ddb4948598b7fb8d385762073de7b2b534d2cfd44372072608a92a",
+      "source": "Kenney Game Icons / checkmark.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/arrow_right.png": {
+      "sha256": "768d7d882448f78554b4a379b2e8f217403e073c9b1735744a8c92ba7d31005f",
+      "source": "Kenney Game Icons / arrowRight.png",
+      "license": "CC0 1.0"
+    },
+    "assets/textures/icons/home.png": {
+      "sha256": "1f6d39df47cb8849feb8f01aad329583f5f014c449c622b39aa154a3eca55160",
+      "source": "Kenney Game Icons / home.png",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/shoot_pistol.ogg": {
+      "sha256": "0afa9e6f60d4a232c4f6c6d493472fbb660c34926041c8044cbca6f590aceef5",
+      "source": "Kenney sci-fi-sounds / laserRetro_000.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/shoot_rifle.ogg": {
+      "sha256": "892f46cbdabf6d3e7d1a7991366934075961cae7b179d714eafaaccecc9c278d",
+      "source": "Kenney sci-fi-sounds / laserLarge_000.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/shoot_shotgun.ogg": {
+      "sha256": "2a3e29dfb63e54c751df054ca87300edd3ea4f1f94be5557662accc7356609da",
+      "source": "Kenney sci-fi-sounds / explosionCrunch_001.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/shoot_shock.ogg": {
+      "sha256": "205446dba77c34d200514927d3ce5329d412fce73c277f4aa9ddee38f151b57d",
+      "source": "Kenney sci-fi-sounds / forceField_001.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/melee_swing.ogg": {
+      "sha256": "085cddbae572ef9ba61e9e7dfe2cadc4ef1472cfad54ca9114d2bbe6dc90b634",
+      "source": "Kenney rpg-audio / knifeSlice.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/hit_metal.ogg": {
+      "sha256": "a21373e25cb19524a7ab74fe7595704b9c8cc7a6cbf9d4616cf11589bde049c7",
+      "source": "Kenney sci-fi-sounds / impactMetal_000.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/explosion.ogg": {
+      "sha256": "8adbb5cda39e866cb693d58c535bfdec0f3f68fe3c8c3aebabe618301827f660",
+      "source": "Kenney sci-fi-sounds / explosionCrunch_000.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/boss_slam.ogg": {
+      "sha256": "31fd7143c2b4974c4fb3680fc6a8d98246fabf1056e42b64b28329f3bc7b5edc",
+      "source": "Kenney sci-fi-sounds / lowFrequency_explosion_000.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/ui_click.ogg": {
+      "sha256": "438755b0a6193732cc631e3d4ea36161d7ac680e5fe927383961fd6c7c9bd938",
+      "source": "Kenney ui-pack / click-a.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/ui_confirm.ogg": {
+      "sha256": "519225daa7cc8510e15fb51a7e0fe4eab38a52e3b84c7a223c24f5207b92c9ff",
+      "source": "Kenney ui-pack / switch-a.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/pickup.ogg": {
+      "sha256": "40771a16548ff819fff95ac05b19cf220ecbbd352d560fb97d34200d33b88dc4",
+      "source": "Kenney rpg-audio / handleCoins.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/reload.ogg": {
+      "sha256": "e5bef51930d8255c5767f3aab80dabadec5c00788a53a8754c7c91d25eecfa30",
+      "source": "Kenney rpg-audio / metalClick.ogg",
+      "license": "CC0 1.0"
+    },
+    "assets/audio/hit_flesh.ogg": {
+      "sha256": "bea2f53bc7ff785fd14c7a4c762a077dbc903637e135c1d41f55ed10bfb535fc",
+      "source": "Kenney impact-sounds / impactPunch_medium_000.ogg",
+      "license": "CC0 1.0"
+    }
+  }
+}

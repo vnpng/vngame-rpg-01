@@ -1,0 +1,134 @@
+{
+  "level_cap": 12,
+  "attribute_cap": 20,
+  "base_attrs": 5,
+  "shock_core_loss_per_sec": 2.2,
+  "boss_shock_mult": 0.25,
+  "capacitor_delay": 10.0,
+  "capacitor_cooldown": 90.0,
+  "capacitor_torso_restore_pct": 0.15,
+  "capacitor_core_cost": 8.0,
+  "pulse_cooldown": 10.0,
+  "pulse_radius": 135.0,
+  "pulse_base_damage": 8.0,
+  "interact_range": 105.0,
+  "assembly_range": 165.0,
+  "carry_range": 75.0,
+  "safe_zone_center": [
+    1050,
+    3400
+  ],
+  "safe_zone_radius": 620,
+  "autosave_interval_real_sec": 90,
+  "salvage_respawn_sec": 120.0,
+  "landmarks": {
+    "base_terminal": [
+      1050,
+      3400
+    ],
+    "base_assembly": [
+      1160,
+      3360
+    ],
+    "base_stash": [
+      940,
+      3340
+    ],
+    "base_bed": [
+      960,
+      3500
+    ],
+    "beacon_base": [
+      1050,
+      3540
+    ],
+    "merchant": [
+      1230,
+      3480
+    ],
+    "doctor": [
+      880,
+      3470
+    ],
+    "recruit_alan": [
+      1210,
+      3320
+    ],
+    "recruit_anvil": [
+      900,
+      3290
+    ],
+    "hero_spawn": [
+      1080,
+      3440
+    ],
+    "wastes_beacon": [
+      2550,
+      3050
+    ],
+    "power_box": [
+      2750,
+      2720
+    ],
+    "wastes_assembly": [
+      2350,
+      2450
+    ],
+    "clinic_crate": [
+      3350,
+      3650
+    ],
+    "lingqi_pos": [
+      2150,
+      3050
+    ],
+    "lingqi_crate": [
+      2110,
+      3100
+    ],
+    "camp_beacon": [
+      4660,
+      2440
+    ],
+    "captain_pos": [
+      4650,
+      2050
+    ],
+    "hospital_beacon": [
+      5400,
+      1380
+    ],
+    "hospital_gate": [
+      5200,
+      1330
+    ],
+    "hospital_assembly": [
+      5000,
+      960
+    ],
+    "boss_pos": [
+      5200,
+      820
+    ]
+  },
+  "difficulty": {
+    "easy": {
+      "name": "拾荒者（轻松）",
+      "enemy_damage": 0.82,
+      "sight_mult": 0.9,
+      "start_scrap": 75
+    },
+    "normal": {
+      "name": "流浪者（标准）",
+      "enemy_damage": 1.0,
+      "sight_mult": 1.0,
+      "start_scrap": 55
+    },
+    "hard": {
+      "name": "锈铁（残酷）",
+      "enemy_damage": 1.2,
+      "sight_mult": 1.08,
+      "start_scrap": 40
+    }
+  }
+}

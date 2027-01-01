@@ -1,0 +1,39 @@
+; Engine configuration file.
+; Godot 4.6 — Rustbody: Wasteland
+
+config_version=5
+
+[application]
+
+config/name="锈躯：荒原"
+config/description="七部位独立生命与可替换义体的废土小队角色扮演游戏"
+config/version="1.0.0"
+run/flush_stdout_on_print=true
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1440
+window/size/viewport_height=810
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=1
+
+[gui]
+
+common/drop_mouse_on_gui_input_disabled=true
+
+[autoload]
+
+GameState="*res://scripts/autoload/game_state.gd"
+AudioManager="*res://scripts/autoload/audio_manager.gd"
+
+[rendering]
+textures/vram_compression/import_etc2_astc=true

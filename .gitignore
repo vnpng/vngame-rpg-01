@@ -1,0 +1,20 @@
+# Godot 4 cache & imported resources
+.godot/
+.import/
+
+# Build outputs & exported binaries
+build/
+*.exe
+*.pck
+*.zip
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.translation
+mono_crash.*.json
+
+# IDE
+.vscode/
+.idea/

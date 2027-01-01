@@ -1,0 +1,107 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+WARNING: Started the engine as `root`/superuser. This is a security risk, and subsystems like audio may not work correctly.
+Set the environment variable `GODOT_SILENCE_ROOT_WARNING` to 1 to silence this warning.
+     at: setup2 (main/main.cpp:3445)
+
+---  GUT  ---
+[1m[INFO]:  [0musing [/root/userdata/workspace/.local/share/godot/app_userdata/锈躯：荒原] for temporary output.
+Godot version:  4.6.0
+GUT version:  9.6.1
+[4m
+
+res://tests/unit/test_body.gd
+[0m* test_seven_independent_parts_and_hp_not_shared
+[31m    [Failed]:  [0mRED: BodyComponent script missing
+      at line 26
+* test_material_bleed_and_acid_rules
+[31m    [Failed]:  [0mRED: BodyComponent missing
+      at line 43
+* test_arm_modifiers_and_two_handed_penalty
+[31m    [Failed]:  [0mRED
+      at line 58
+* test_leg_destroy_and_crawl_rules
+[31m    [Failed]:  [0mRED
+      at line 75
+* test_head_destroy_not_fatal_but_penalized
+[31m    [Failed]:  [0mRED
+      at line 89
+* test_torso_zero_downed_and_core_shock
+[31m    [Failed]:  [0mRED
+      at line 101
+* test_emergency_capacitor_and_enemy_without_it
+[31m    [Failed]:  [0mRED
+      at line 114
+* test_only_core_zero_causes_death
+[31m    [Failed]:  [0mRED
+      at line 128
+* test_sever_drop_and_repair_backpack_part
+[31m    [Failed]:  [0mRED
+      at line 141
+* test_serialize_deserialize_preserves_exact_hp_and_detached_slots
+[31m    [Failed]:  [0mRED
+      at line 153
+[1m0/10 passed.
+[0m[4m
+
+res://tests/unit/test_data_integrity.gd
+[0m* test_all_game_data_references_valid
+[31m    [Failed]:  [0mRED: game_data.gd missing
+      at line 9
+[1m0/1 passed.
+[0m
+
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m[4m
+res://tests/unit/test_body.gd
+[0m- test_seven_independent_parts_and_hp_not_shared
+[31m    [Failed]:  [0mRED: BodyComponent script missing
+          at line 26
+- test_material_bleed_and_acid_rules
+[31m    [Failed]:  [0mRED: BodyComponent missing
+          at line 43
+- test_arm_modifiers_and_two_handed_penalty
+[31m    [Failed]:  [0mRED
+          at line 58
+- test_leg_destroy_and_crawl_rules
+[31m    [Failed]:  [0mRED
+          at line 75
+- test_head_destroy_not_fatal_but_penalized
+[31m    [Failed]:  [0mRED
+          at line 89
+- test_torso_zero_downed_and_core_shock
+[31m    [Failed]:  [0mRED
+          at line 101
+- test_emergency_capacitor_and_enemy_without_it
+[31m    [Failed]:  [0mRED
+          at line 114
+- test_only_core_zero_causes_death
+[31m    [Failed]:  [0mRED
+          at line 128
+- test_sever_drop_and_repair_backpack_part
+[31m    [Failed]:  [0mRED
+          at line 141
+- test_serialize_deserialize_preserves_exact_hp_and_detached_slots
+[31m    [Failed]:  [0mRED
+          at line 153
+[4m
+res://tests/unit/test_data_integrity.gd
+[0m- test_all_game_data_references_valid
+[31m    [Failed]:  [0mRED: game_data.gd missing
+          at line 9
+
+Totals
+------
+Scripts               2
+Tests                11
+Passing Tests      none
+Failing Tests        11
+Asserts            0/11
+Time              0.438s
+
+
+[31m---- 11 failing tests ----
+[0m

@@ -1,0 +1,181 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+---  GUT  ---
+[1m[INFO]:  [0musing [/tmp/godot-data/godot/app_userdata/锈躯：荒原] for temporary output.
+Godot version:  4.6.0
+GUT version:  9.6.1
+[4m
+
+res://tests/integration/test_world_flow.gd
+[0m* test_map_landmarks_reachable
+[31m    [Failed]:  [0mRED: GameWorld missing
+      at line 24
+* test_cover_blocks_line_of_sight
+[31m    [Failed]:  [0mRED
+      at line 41
+* test_npc_and_player_share_damage_rules
+[31m    [Failed]:  [0mRED
+      at line 55
+* test_tactical_pause_freezes_simulation
+[31m    [Failed]:  [0mRED
+      at line 84
+* test_corpse_loot_and_key_delivery
+[31m    [Failed]:  [0mRED
+      at line 106
+* test_boss_phase_limb_and_core_flow
+[31m    [Failed]:  [0mRED
+      at line 136
+* test_emergency_evacuation_recovers_downed_not_dead
+[31m    [Failed]:  [0mRED
+      at line 158
+* test_nonlinear_full_world_playthrough_and_save_restore
+[31m    [Failed]:  [0mRED
+      at line 184
+[1m0/8 passed.
+[0m[4m
+
+res://tests/unit/test_actor_rules.gd
+[0m* test_reload_ammo_and_empty_fallback_to_fists
+* test_weapon_swap_no_ammo_dup
+* test_pulse_cooldown_and_carry_rules
+[1m3/3 passed.
+[0m[4m
+
+res://tests/unit/test_audio_manager.gd
+[0m* test_audio_manager_safe_playback_and_volumes
+[31m    [Failed]:  [0mRED: AudioManager missing
+      at line 7
+[1m0/1 passed.
+[0m[4m
+
+res://tests/unit/test_body.gd
+[0m* test_seven_independent_parts_and_hp_not_shared
+* test_material_bleed_and_acid_rules
+* test_arm_modifiers_and_two_handed_penalty
+* test_leg_destroy_and_crawl_rules
+* test_head_destroy_not_fatal_but_penalized
+* test_torso_zero_downed_and_core_shock
+* test_emergency_capacitor_and_enemy_without_it
+* test_only_core_zero_causes_death
+* test_sever_drop_and_repair_backpack_part
+* test_serialize_deserialize_preserves_exact_hp_and_detached_slots
+[1m10/10 passed.
+[0m[4m
+
+res://tests/unit/test_combat.gd
+[0m* test_core_protected_by_torso
+* test_core_exposed_when_torso_destroyed
+* test_preferred_slot_hit_penalty_and_landing
+* test_armor_ratio_penetration_minimum_one
+* test_shock_vs_metal_and_short_circuit
+* test_two_hand_single_arm_penalty
+* test_combat_deterministic_seed
+[1m7/7 passed.
+[0m[4m
+
+res://tests/unit/test_data_integrity.gd
+[0m* test_all_game_data_references_valid
+[1m1/1 passed.
+[0m[4m
+
+res://tests/unit/test_game_state.gd
+[0m* test_speed_steps_pause_and_modal_freeze
+[1m1/1 passed.
+[0m[4m
+
+res://tests/unit/test_inventory.gd
+[0m* test_stack_consumables_but_not_parts
+* test_part_hp_preserved_on_remove_add
+* test_remove_item_atomic_when_insufficient
+* test_weight_calculation
+[1m4/4 passed.
+[0m[4m
+
+res://tests/unit/test_medical.gd
+[0m* test_assemble_preserves_both_durabilities
+* test_install_low_durability_part_does_not_full_heal
+* test_destroyed_old_part_salvaged
+* test_assemble_invalid_conditions_atomic
+* test_core_swap_confirmation_and_death_rule
+* test_bench_repair_destroyed_torso_recovers
+* test_field_treat_priority_and_resources
+[1m7/7 passed.
+[0m[4m
+
+res://tests/unit/test_navigation.gd
+[0m* test_navigation_and_cover_rules
+* test_diagonal_corner_cutting_blocked
+[1m2/2 passed.
+[0m[4m
+
+res://tests/unit/test_quests.gd
+[0m* test_initial_objective_and_repair_terminal
+* test_nonlinear_main_quest_to_victory
+* test_side_quests_and_persistence
+[1m3/3 passed.
+[0m[4m
+
+res://tests/unit/test_save_system.gd
+[0m* test_save_full_roundtrip
+* test_save_corrupt_falls_back_to_bak
+* test_save_newer_version_rejected
+[1m3/3 passed.
+[0m[4m
+
+res://tests/unit/test_stats.gd
+[0m* test_derived_stats_return_to_base_after_equip_unequip
+* test_xp_curve_and_level_cap
+* test_allocate_point_limits
+* test_carry_overweight_and_well_fed
+[1m4/4 passed.
+[0m
+
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m[4m
+res://tests/integration/test_world_flow.gd
+[0m- test_map_landmarks_reachable
+[31m    [Failed]:  [0mRED: GameWorld missing
+          at line 24
+- test_cover_blocks_line_of_sight
+[31m    [Failed]:  [0mRED
+          at line 41
+- test_npc_and_player_share_damage_rules
+[31m    [Failed]:  [0mRED
+          at line 55
+- test_tactical_pause_freezes_simulation
+[31m    [Failed]:  [0mRED
+          at line 84
+- test_corpse_loot_and_key_delivery
+[31m    [Failed]:  [0mRED
+          at line 106
+- test_boss_phase_limb_and_core_flow
+[31m    [Failed]:  [0mRED
+          at line 136
+- test_emergency_evacuation_recovers_downed_not_dead
+[31m    [Failed]:  [0mRED
+          at line 158
+- test_nonlinear_full_world_playthrough_and_save_restore
+[31m    [Failed]:  [0mRED
+          at line 184
+[4m
+res://tests/unit/test_audio_manager.gd
+[0m- test_audio_manager_safe_playback_and_volumes
+[31m    [Failed]:  [0mRED: AudioManager missing
+          at line 7
+
+Totals
+------
+Scripts              13
+Tests                54
+Passing Tests        45
+Failing Tests         9
+Asserts           1882/1891
+Time              0.51s
+
+
+[31m---- 9 failing tests ----
+[0m

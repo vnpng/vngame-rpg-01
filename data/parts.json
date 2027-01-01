@@ -1,0 +1,741 @@
+{
+  "part_flesh_head": {
+    "id": "part_flesh_head",
+    "name": "血肉头部",
+    "slot": "head",
+    "tier": 1,
+    "series": "flesh",
+    "max_hp": 52.0,
+    "armor": 2.0,
+    "material": "flesh",
+    "weight": 2.0,
+    "value": 25,
+    "mods": {},
+    "color": [
+      0.76,
+      0.57,
+      0.46
+    ],
+    "desc": "原生组织，医疗凝胶可修，易出血且怕酸液。"
+  },
+  "part_flesh_torso": {
+    "id": "part_flesh_torso",
+    "name": "血肉躯干",
+    "slot": "torso",
+    "tier": 1,
+    "series": "flesh",
+    "max_hp": 95.0,
+    "armor": 4.0,
+    "material": "flesh",
+    "weight": 8.0,
+    "value": 38,
+    "mods": {},
+    "color": [
+      0.76,
+      0.57,
+      0.46
+    ],
+    "desc": "原生组织，医疗凝胶可修，易出血且怕酸液。"
+  },
+  "part_flesh_left_arm": {
+    "id": "part_flesh_left_arm",
+    "name": "血肉左臂",
+    "slot": "left_arm",
+    "tier": 1,
+    "series": "flesh",
+    "max_hp": 58.0,
+    "armor": 2.0,
+    "material": "flesh",
+    "weight": 4.0,
+    "value": 27,
+    "mods": {},
+    "color": [
+      0.76,
+      0.57,
+      0.46
+    ],
+    "desc": "原生组织，医疗凝胶可修，易出血且怕酸液。"
+  },
+  "part_flesh_right_arm": {
+    "id": "part_flesh_right_arm",
+    "name": "血肉右臂",
+    "slot": "right_arm",
+    "tier": 1,
+    "series": "flesh",
+    "max_hp": 58.0,
+    "armor": 2.0,
+    "material": "flesh",
+    "weight": 4.0,
+    "value": 27,
+    "mods": {},
+    "color": [
+      0.76,
+      0.57,
+      0.46
+    ],
+    "desc": "原生组织，医疗凝胶可修，易出血且怕酸液。"
+  },
+  "part_flesh_left_leg": {
+    "id": "part_flesh_left_leg",
+    "name": "血肉左腿",
+    "slot": "left_leg",
+    "tier": 1,
+    "series": "flesh",
+    "max_hp": 64.0,
+    "armor": 2.0,
+    "material": "flesh",
+    "weight": 5.0,
+    "value": 28,
+    "mods": {},
+    "color": [
+      0.76,
+      0.57,
+      0.46
+    ],
+    "desc": "原生组织，医疗凝胶可修，易出血且怕酸液。"
+  },
+  "part_flesh_right_leg": {
+    "id": "part_flesh_right_leg",
+    "name": "血肉右腿",
+    "slot": "right_leg",
+    "tier": 1,
+    "series": "flesh",
+    "max_hp": 64.0,
+    "armor": 2.0,
+    "material": "flesh",
+    "weight": 5.0,
+    "value": 28,
+    "mods": {},
+    "color": [
+      0.76,
+      0.57,
+      0.46
+    ],
+    "desc": "原生组织，医疗凝胶可修，易出血且怕酸液。"
+  },
+  "part_flesh_core": {
+    "id": "part_flesh_core",
+    "name": "血肉芯核",
+    "slot": "core",
+    "tier": 1,
+    "series": "flesh",
+    "max_hp": 60.0,
+    "armor": 3.0,
+    "material": "flesh",
+    "weight": 2.0,
+    "value": 28,
+    "mods": {},
+    "color": [
+      0.76,
+      0.57,
+      0.46
+    ],
+    "desc": "原生组织，医疗凝胶可修，易出血且怕酸液。"
+  },
+  "part_scrap_head": {
+    "id": "part_scrap_head",
+    "name": "铆接头部",
+    "slot": "head",
+    "tier": 2,
+    "series": "scrap",
+    "max_hp": 72.0,
+    "armor": 6.0,
+    "material": "metal",
+    "weight": 4.0,
+    "value": 44,
+    "mods": {
+      "accuracy": 2
+    },
+    "color": [
+      0.49,
+      0.53,
+      0.57
+    ],
+    "desc": "废料铆接金属义体，耐打、几乎不出血、不怕酸液。"
+  },
+  "part_scrap_torso": {
+    "id": "part_scrap_torso",
+    "name": "铆接躯干",
+    "slot": "torso",
+    "tier": 2,
+    "series": "scrap",
+    "max_hp": 130.0,
+    "armor": 10.0,
+    "material": "metal",
+    "weight": 16.0,
+    "value": 63,
+    "mods": {},
+    "color": [
+      0.49,
+      0.53,
+      0.57
+    ],
+    "desc": "废料铆接金属义体，耐打、几乎不出血、不怕酸液。"
+  },
+  "part_scrap_left_arm": {
+    "id": "part_scrap_left_arm",
+    "name": "铆接左臂",
+    "slot": "left_arm",
+    "tier": 2,
+    "series": "scrap",
+    "max_hp": 78.0,
+    "armor": 6.0,
+    "material": "metal",
+    "weight": 7.0,
+    "value": 46,
+    "mods": {
+      "melee_damage_pct": 0.05
+    },
+    "color": [
+      0.49,
+      0.53,
+      0.57
+    ],
+    "desc": "废料铆接金属义体，耐打、几乎不出血、不怕酸液。"
+  },
+  "part_scrap_right_arm": {
+    "id": "part_scrap_right_arm",
+    "name": "铆接右臂",
+    "slot": "right_arm",
+    "tier": 2,
+    "series": "scrap",
+    "max_hp": 78.0,
+    "armor": 6.0,
+    "material": "metal",
+    "weight": 7.0,
+    "value": 46,
+    "mods": {
+      "melee_damage_pct": 0.05
+    },
+    "color": [
+      0.49,
+      0.53,
+      0.57
+    ],
+    "desc": "废料铆接金属义体，耐打、几乎不出血、不怕酸液。"
+  },
+  "part_scrap_left_leg": {
+    "id": "part_scrap_left_leg",
+    "name": "铆接左腿",
+    "slot": "left_leg",
+    "tier": 2,
+    "series": "scrap",
+    "max_hp": 86.0,
+    "armor": 6.0,
+    "material": "metal",
+    "weight": 9.0,
+    "value": 47,
+    "mods": {
+      "carry_bonus": 3
+    },
+    "color": [
+      0.49,
+      0.53,
+      0.57
+    ],
+    "desc": "废料铆接金属义体，耐打、几乎不出血、不怕酸液。"
+  },
+  "part_scrap_right_leg": {
+    "id": "part_scrap_right_leg",
+    "name": "铆接右腿",
+    "slot": "right_leg",
+    "tier": 2,
+    "series": "scrap",
+    "max_hp": 86.0,
+    "armor": 6.0,
+    "material": "metal",
+    "weight": 9.0,
+    "value": 47,
+    "mods": {
+      "carry_bonus": 3
+    },
+    "color": [
+      0.49,
+      0.53,
+      0.57
+    ],
+    "desc": "废料铆接金属义体，耐打、几乎不出血、不怕酸液。"
+  },
+  "part_scrap_core": {
+    "id": "part_scrap_core",
+    "name": "铆接芯核",
+    "slot": "core",
+    "tier": 2,
+    "series": "scrap",
+    "max_hp": 88.0,
+    "armor": 7.0,
+    "material": "metal",
+    "weight": 5.0,
+    "value": 49,
+    "mods": {
+      "torso_armor_bonus": 1
+    },
+    "color": [
+      0.49,
+      0.53,
+      0.57
+    ],
+    "desc": "废料铆接金属义体，耐打、几乎不出血、不怕酸液。"
+  },
+  "part_industrial_head": {
+    "id": "part_industrial_head",
+    "name": "工业重甲头部",
+    "slot": "head",
+    "tier": 3,
+    "series": "industrial",
+    "max_hp": 105.0,
+    "armor": 13.0,
+    "material": "metal",
+    "weight": 7.0,
+    "value": 76,
+    "mods": {
+      "accuracy": 4
+    },
+    "color": [
+      0.33,
+      0.41,
+      0.5
+    ],
+    "desc": "重型工业外骨骼件，护甲与结构强度出色，但较重。"
+  },
+  "part_industrial_torso": {
+    "id": "part_industrial_torso",
+    "name": "工业重甲躯干",
+    "slot": "torso",
+    "tier": 3,
+    "series": "industrial",
+    "max_hp": 185.0,
+    "armor": 19.0,
+    "material": "metal",
+    "weight": 26.0,
+    "value": 102,
+    "mods": {
+      "carry_bonus": 8,
+      "accuracy": -2
+    },
+    "color": [
+      0.33,
+      0.41,
+      0.5
+    ],
+    "desc": "重型工业外骨骼件，护甲与结构强度出色，但较重。"
+  },
+  "part_industrial_left_arm": {
+    "id": "part_industrial_left_arm",
+    "name": "工业重甲左臂",
+    "slot": "left_arm",
+    "tier": 3,
+    "series": "industrial",
+    "max_hp": 115.0,
+    "armor": 13.0,
+    "material": "metal",
+    "weight": 11.0,
+    "value": 78,
+    "mods": {
+      "melee_damage_pct": 0.15,
+      "ranged_damage_pct": 0.05
+    },
+    "color": [
+      0.33,
+      0.41,
+      0.5
+    ],
+    "desc": "重型工业外骨骼件，护甲与结构强度出色，但较重。"
+  },
+  "part_industrial_right_arm": {
+    "id": "part_industrial_right_arm",
+    "name": "工业重甲右臂",
+    "slot": "right_arm",
+    "tier": 3,
+    "series": "industrial",
+    "max_hp": 115.0,
+    "armor": 13.0,
+    "material": "metal",
+    "weight": 11.0,
+    "value": 78,
+    "mods": {
+      "melee_damage_pct": 0.15,
+      "ranged_damage_pct": 0.05
+    },
+    "color": [
+      0.33,
+      0.41,
+      0.5
+    ],
+    "desc": "重型工业外骨骼件，护甲与结构强度出色，但较重。"
+  },
+  "part_industrial_left_leg": {
+    "id": "part_industrial_left_leg",
+    "name": "工业重甲左腿",
+    "slot": "left_leg",
+    "tier": 3,
+    "series": "industrial",
+    "max_hp": 125.0,
+    "armor": 12.0,
+    "material": "metal",
+    "weight": 14.0,
+    "value": 79,
+    "mods": {
+      "carry_bonus": 10
+    },
+    "color": [
+      0.33,
+      0.41,
+      0.5
+    ],
+    "desc": "重型工业外骨骼件，护甲与结构强度出色，但较重。"
+  },
+  "part_industrial_right_leg": {
+    "id": "part_industrial_right_leg",
+    "name": "工业重甲右腿",
+    "slot": "right_leg",
+    "tier": 3,
+    "series": "industrial",
+    "max_hp": 125.0,
+    "armor": 12.0,
+    "material": "metal",
+    "weight": 14.0,
+    "value": 79,
+    "mods": {
+      "carry_bonus": 10
+    },
+    "color": [
+      0.33,
+      0.41,
+      0.5
+    ],
+    "desc": "重型工业外骨骼件，护甲与结构强度出色，但较重。"
+  },
+  "part_industrial_core": {
+    "id": "part_industrial_core",
+    "name": "工业重甲芯核",
+    "slot": "core",
+    "tier": 3,
+    "series": "industrial",
+    "max_hp": 120.0,
+    "armor": 12.0,
+    "material": "metal",
+    "weight": 8.0,
+    "value": 78,
+    "mods": {
+      "torso_armor_bonus": 3
+    },
+    "color": [
+      0.33,
+      0.41,
+      0.5
+    ],
+    "desc": "重型工业外骨骼件，护甲与结构强度出色，但较重。"
+  },
+  "part_agile_head": {
+    "id": "part_agile_head",
+    "name": "猎手轻型头部",
+    "slot": "head",
+    "tier": 3,
+    "series": "agile",
+    "max_hp": 82.0,
+    "armor": 8.0,
+    "material": "metal",
+    "weight": 3.0,
+    "value": 64,
+    "mods": {
+      "accuracy": 6
+    },
+    "color": [
+      0.22,
+      0.53,
+      0.51
+    ],
+    "desc": "轻量伺服外骨骼，提升命中、机动与闪避。"
+  },
+  "part_agile_torso": {
+    "id": "part_agile_torso",
+    "name": "猎手轻型躯干",
+    "slot": "torso",
+    "tier": 3,
+    "series": "agile",
+    "max_hp": 140.0,
+    "armor": 13.0,
+    "material": "metal",
+    "weight": 12.0,
+    "value": 84,
+    "mods": {
+      "evasion": 4,
+      "speed_pct": 0.05
+    },
+    "color": [
+      0.22,
+      0.53,
+      0.51
+    ],
+    "desc": "轻量伺服外骨骼，提升命中、机动与闪避。"
+  },
+  "part_agile_left_arm": {
+    "id": "part_agile_left_arm",
+    "name": "猎手轻型左臂",
+    "slot": "left_arm",
+    "tier": 3,
+    "series": "agile",
+    "max_hp": 88.0,
+    "armor": 8.0,
+    "material": "metal",
+    "weight": 5.0,
+    "value": 66,
+    "mods": {
+      "accuracy": 5,
+      "ranged_damage_pct": 0.06
+    },
+    "color": [
+      0.22,
+      0.53,
+      0.51
+    ],
+    "desc": "轻量伺服外骨骼，提升命中、机动与闪避。"
+  },
+  "part_agile_right_arm": {
+    "id": "part_agile_right_arm",
+    "name": "猎手轻型右臂",
+    "slot": "right_arm",
+    "tier": 3,
+    "series": "agile",
+    "max_hp": 88.0,
+    "armor": 8.0,
+    "material": "metal",
+    "weight": 5.0,
+    "value": 66,
+    "mods": {
+      "accuracy": 5,
+      "ranged_damage_pct": 0.06
+    },
+    "color": [
+      0.22,
+      0.53,
+      0.51
+    ],
+    "desc": "轻量伺服外骨骼，提升命中、机动与闪避。"
+  },
+  "part_agile_left_leg": {
+    "id": "part_agile_left_leg",
+    "name": "猎手轻型左腿",
+    "slot": "left_leg",
+    "tier": 3,
+    "series": "agile",
+    "max_hp": 95.0,
+    "armor": 8.0,
+    "material": "metal",
+    "weight": 7.0,
+    "value": 67,
+    "mods": {
+      "speed_pct": 0.12,
+      "evasion": 5
+    },
+    "color": [
+      0.22,
+      0.53,
+      0.51
+    ],
+    "desc": "轻量伺服外骨骼，提升命中、机动与闪避。"
+  },
+  "part_agile_right_leg": {
+    "id": "part_agile_right_leg",
+    "name": "猎手轻型右腿",
+    "slot": "right_leg",
+    "tier": 3,
+    "series": "agile",
+    "max_hp": 95.0,
+    "armor": 8.0,
+    "material": "metal",
+    "weight": 7.0,
+    "value": 67,
+    "mods": {
+      "speed_pct": 0.12,
+      "evasion": 5
+    },
+    "color": [
+      0.22,
+      0.53,
+      0.51
+    ],
+    "desc": "轻量伺服外骨骼，提升命中、机动与闪避。"
+  },
+  "part_agile_core": {
+    "id": "part_agile_core",
+    "name": "猎手轻型芯核",
+    "slot": "core",
+    "tier": 3,
+    "series": "agile",
+    "max_hp": 100.0,
+    "armor": 8.0,
+    "material": "metal",
+    "weight": 4.0,
+    "value": 68,
+    "mods": {
+      "crit_chance": 3,
+      "evasion": 2
+    },
+    "color": [
+      0.22,
+      0.53,
+      0.51
+    ],
+    "desc": "轻量伺服外骨骼，提升命中、机动与闪避。"
+  },
+  "part_proto_head": {
+    "id": "part_proto_head",
+    "name": "原型实验头部",
+    "slot": "head",
+    "tier": 4,
+    "series": "proto",
+    "max_hp": 138.0,
+    "armor": 18.0,
+    "material": "synthetic",
+    "weight": 4.0,
+    "value": 118,
+    "mods": {
+      "accuracy": 9,
+      "crit_chance": 3
+    },
+    "color": [
+      0.86,
+      0.86,
+      0.8
+    ],
+    "desc": "装配医院实验级合成义体，性能顶尖，维修包维护效率更高。"
+  },
+  "part_proto_torso": {
+    "id": "part_proto_torso",
+    "name": "原型实验躯干",
+    "slot": "torso",
+    "tier": 4,
+    "series": "proto",
+    "max_hp": 235.0,
+    "armor": 26.0,
+    "material": "synthetic",
+    "weight": 15.0,
+    "value": 150,
+    "mods": {
+      "evasion": 5,
+      "melee_damage_pct": 0.08,
+      "ranged_damage_pct": 0.08
+    },
+    "color": [
+      0.86,
+      0.86,
+      0.8
+    ],
+    "desc": "装配医院实验级合成义体，性能顶尖，维修包维护效率更高。"
+  },
+  "part_proto_left_arm": {
+    "id": "part_proto_left_arm",
+    "name": "原型实验左臂",
+    "slot": "left_arm",
+    "tier": 4,
+    "series": "proto",
+    "max_hp": 135.0,
+    "armor": 17.0,
+    "material": "synthetic",
+    "weight": 6.0,
+    "value": 116,
+    "mods": {
+      "melee_damage_pct": 0.2,
+      "ranged_damage_pct": 0.14
+    },
+    "color": [
+      0.86,
+      0.86,
+      0.8
+    ],
+    "desc": "装配医院实验级合成义体，性能顶尖，维修包维护效率更高。"
+  },
+  "part_proto_right_arm": {
+    "id": "part_proto_right_arm",
+    "name": "原型实验右臂",
+    "slot": "right_arm",
+    "tier": 4,
+    "series": "proto",
+    "max_hp": 135.0,
+    "armor": 17.0,
+    "material": "synthetic",
+    "weight": 6.0,
+    "value": 116,
+    "mods": {
+      "melee_damage_pct": 0.2,
+      "ranged_damage_pct": 0.14
+    },
+    "color": [
+      0.86,
+      0.86,
+      0.8
+    ],
+    "desc": "装配医院实验级合成义体，性能顶尖，维修包维护效率更高。"
+  },
+  "part_proto_left_leg": {
+    "id": "part_proto_left_leg",
+    "name": "原型实验左腿",
+    "slot": "left_leg",
+    "tier": 4,
+    "series": "proto",
+    "max_hp": 145.0,
+    "armor": 18.0,
+    "material": "synthetic",
+    "weight": 8.0,
+    "value": 119,
+    "mods": {
+      "speed_pct": 0.16,
+      "evasion": 7,
+      "carry_bonus": 6
+    },
+    "color": [
+      0.86,
+      0.86,
+      0.8
+    ],
+    "desc": "装配医院实验级合成义体，性能顶尖，维修包维护效率更高。"
+  },
+  "part_proto_right_leg": {
+    "id": "part_proto_right_leg",
+    "name": "原型实验右腿",
+    "slot": "right_leg",
+    "tier": 4,
+    "series": "proto",
+    "max_hp": 145.0,
+    "armor": 18.0,
+    "material": "synthetic",
+    "weight": 8.0,
+    "value": 119,
+    "mods": {
+      "speed_pct": 0.16,
+      "evasion": 7,
+      "carry_bonus": 6
+    },
+    "color": [
+      0.86,
+      0.86,
+      0.8
+    ],
+    "desc": "装配医院实验级合成义体，性能顶尖，维修包维护效率更高。"
+  },
+  "part_proto_core": {
+    "id": "part_proto_core",
+    "name": "原型实验芯核",
+    "slot": "core",
+    "tier": 4,
+    "series": "proto",
+    "max_hp": 150.0,
+    "armor": 16.0,
+    "material": "synthetic",
+    "weight": 5.0,
+    "value": 117,
+    "mods": {
+      "torso_armor_bonus": 4,
+      "crit_chance": 3,
+      "ranged_damage_pct": 0.05
+    },
+    "color": [
+      0.86,
+      0.86,
+      0.8
+    ],
+    "desc": "装配医院实验级合成义体，性能顶尖，维修包维护效率更高。"
+  }
+}

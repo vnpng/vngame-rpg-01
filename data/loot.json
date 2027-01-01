@@ -1,0 +1,90 @@
+{
+  "shop_stock_refresh_seconds": 360.0,
+  "shop_weapons": [
+    "wrench",
+    "machete",
+    "pistol",
+    "smg",
+    "shotgun",
+    "rifle",
+    "arc_gun"
+  ],
+  "loot_by_tier": {
+    "1": {
+      "scrap": [
+        10,
+        24
+      ],
+      "ammo": [
+        8,
+        22
+      ],
+      "gel_chance": 0.45,
+      "kit_chance": 0.28,
+      "ration_chance": 0.3,
+      "parts_count": [
+        1,
+        2
+      ]
+    },
+    "2": {
+      "scrap": [
+        18,
+        38
+      ],
+      "ammo": [
+        14,
+        30
+      ],
+      "gel_chance": 0.48,
+      "kit_chance": 0.35,
+      "ration_chance": 0.3,
+      "parts_count": [
+        1,
+        2
+      ]
+    },
+    "3": {
+      "scrap": [
+        28,
+        55
+      ],
+      "ammo": [
+        18,
+        38
+      ],
+      "gel_chance": 0.55,
+      "kit_chance": 0.45,
+      "ration_chance": 0.35,
+      "parts_count": [
+        2,
+        3
+      ]
+    },
+    "4": {
+      "scrap": [
+        60,
+        120
+      ],
+      "ammo": [
+        28,
+        55
+      ],
+      "gel_chance": 0.8,
+      "kit_chance": 0.7,
+      "ration_chance": 0.5,
+      "parts_count": [
+        3,
+        3
+      ]
+    }
+  },
+  "salvage_rewards": {
+    "scrap": [
+      8,
+      18
+    ],
+    "ammo_chance": 0.3,
+    "kit_chance": 0.2
+  }
+}

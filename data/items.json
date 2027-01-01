@@ -1,0 +1,74 @@
+{
+  "med_gel": {
+    "id": "med_gel",
+    "name": "医疗凝胶",
+    "kind": "consumable",
+    "weight": 0.4,
+    "value": 18,
+    "stackable": true,
+    "desc": "治疗血肉部件、止血，或对损毁的血肉躯干紧急封创。"
+  },
+  "repair_kit": {
+    "id": "repair_kit",
+    "name": "维修包",
+    "kind": "consumable",
+    "weight": 0.8,
+    "value": 24,
+    "stackable": true,
+    "desc": "维修金属/合成部件，也能封补金属躯干或修理终端。"
+  },
+  "ammo": {
+    "id": "ammo",
+    "name": "通用弹药",
+    "kind": "consumable",
+    "weight": 0.04,
+    "value": 1,
+    "stackable": true,
+    "desc": "标准废土弹药，手枪、步枪、霰弹与电弧器通用。"
+  },
+  "ration": {
+    "id": "ration",
+    "name": "强化口粮",
+    "kind": "consumable",
+    "weight": 0.35,
+    "value": 10,
+    "stackable": true,
+    "desc": "食用后修复一个部件并振奋精神，短时间内移速与命中提升。"
+  },
+  "energy_cell": {
+    "id": "energy_cell",
+    "name": "能源组件",
+    "kind": "quest",
+    "weight": 2.0,
+    "value": 0,
+    "stackable": false,
+    "desc": "缝补站信号终端急需的高密度电池。"
+  },
+  "hospital_key": {
+    "id": "hospital_key",
+    "name": "医院通行密钥",
+    "kind": "quest",
+    "weight": 0.2,
+    "value": 0,
+    "stackable": false,
+    "desc": "开启装配医院南侧门禁，不会被消耗。"
+  },
+  "surgical_case": {
+    "id": "surgical_case",
+    "name": "医生的手术箱",
+    "kind": "quest",
+    "weight": 3.0,
+    "value": 0,
+    "stackable": false,
+    "desc": "白芷医生遗落在废弃诊所的专业手术箱。"
+  },
+  "central_core": {
+    "id": "central_core",
+    "name": "中枢芯核",
+    "kind": "quest",
+    "weight": 4.0,
+    "value": 0,
+    "stackable": false,
+    "desc": "装配医院的核心控制芯核，带回缝补站终端上传。"
+  }
+}

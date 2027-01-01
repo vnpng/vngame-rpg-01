@@ -1,0 +1,71 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+---  GUT  ---
+[1m[INFO]:  [0musing [/tmp/godot-data/godot/app_userdata/锈躯：荒原] for temporary output.
+Godot version:  4.6.0
+GUT version:  9.6.1
+[4m
+
+res://tests/unit/test_body.gd
+[0m* test_seven_independent_parts_and_hp_not_shared
+* test_material_bleed_and_acid_rules
+* test_arm_modifiers_and_two_handed_penalty
+* test_leg_destroy_and_crawl_rules
+* test_head_destroy_not_fatal_but_penalized
+* test_torso_zero_downed_and_core_shock
+* test_emergency_capacitor_and_enemy_without_it
+* test_only_core_zero_causes_death
+* test_sever_drop_and_repair_backpack_part
+* test_serialize_deserialize_preserves_exact_hp_and_detached_slots
+[1m10/10 passed.
+[0m[4m
+
+res://tests/unit/test_combat.gd
+[0m* test_core_protected_by_torso
+* test_core_exposed_when_torso_destroyed
+* test_preferred_slot_hit_penalty_and_landing
+* test_armor_ratio_penetration_minimum_one
+* test_shock_vs_metal_and_short_circuit
+* test_two_hand_single_arm_penalty
+* test_combat_deterministic_seed
+[1m7/7 passed.
+[0m[4m
+
+res://tests/unit/test_data_integrity.gd
+[0m* test_all_game_data_references_valid
+[1m1/1 passed.
+[0m[4m
+
+res://tests/unit/test_inventory.gd
+[0m* test_stack_consumables_but_not_parts
+* test_part_hp_preserved_on_remove_add
+* test_remove_item_atomic_when_insufficient
+* test_weight_calculation
+[1m4/4 passed.
+[0m[4m
+
+res://tests/unit/test_stats.gd
+[0m* test_derived_stats_return_to_base_after_equip_unequip
+* test_xp_curve_and_level_cap
+* test_allocate_point_limits
+* test_carry_overweight_and_well_fed
+[1m4/4 passed.
+[0m
+
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m
+Totals
+------
+Scripts               5
+Tests                26
+Passing Tests        26
+Asserts            1582
+Time              0.476s
+
+
+[32m---- All tests passed! ----
+[0m

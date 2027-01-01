@@ -66,14 +66,14 @@ func _draw_backdrop() -> void:
 		# Road center line
 		if r.size() >= 2:
 			for i in range(r.size() - 1):
-				var seg_len := r[i].distance_to(r[i + 1])
+				var seg_len: float = (r[i] as Vector2).distance_to(r[i + 1] as Vector2)
 				var dash_count := int(seg_len / 48.0)
 				for j in range(dash_count):
 					if j % 2 == 0:
 						var t_start := float(j) / float(dash_count)
 						var t_end := float(j + 1) / float(dash_count)
-						var p1 := r[i].lerp(r[i + 1], t_start)
-						var p2 := r[i].lerp(r[i + 1], t_end)
+						var p1: Vector2 = (r[i] as Vector2).lerp(r[i + 1] as Vector2, t_start)
+						var p2: Vector2 = (r[i] as Vector2).lerp(r[i + 1] as Vector2, t_end)
 						draw_line(p1, p2, Color(0.85, 0.75, 0.40, 0.7), 2.0, true)
 
 	# Concrete pad grid on station, hazard tiles in hospital.

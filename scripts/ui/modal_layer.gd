@@ -84,7 +84,7 @@ func _build_frame() -> void:
 	_panel.add_theme_stylebox_override("panel", U.box_style(Color(0.09, 0.115, 0.15, 0.98), U.BORDER_BRIGHT, 10, 2, 14, 12))
 	add_child(_panel)
 
-	var root_v := VBoxContainer.new()
+	var root_v: Variant = VBoxContainer.new()
 	root_v.name = "ModalRootVBox"
 	root_v.add_theme_constant_override("separation", 8)
 	root_v.size_flags_vertical = Control.SIZE_EXPAND_FILL

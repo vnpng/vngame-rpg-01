@@ -160,7 +160,7 @@ func _draw_body_upright(aim: float, s: float, accent: Color, is_boss: bool, down
 		for i in range(6):
 			var a := TAU * float(i) / 6.0
 			hex.append(Vector2(cos(a) * 5.5, sin(a) * 6.0 - 1.0))
-				if cr > 0.5:
+		if cr > 0.5:
 			var glow_col := Color(core_col.r, core_col.g, core_col.b, 0.25)
 			draw_circle(Vector2(0, -1), 10.0, glow_col)
 		draw_colored_polygon(hex, core_col)
@@ -284,19 +284,18 @@ func _draw_nameplate(s: float, downed: bool) -> void:
 	elif team == "civilian":
 		name_col = Color(1.0, 0.88, 0.58)
 	var y0 := -50.0 * s
-	# Nameplate shadow background for readability.
-		draw_rect(Rect2(-62, y0 - 12, 124, 16), Color(0.05, 0.08, 0.12, 0.75))
-		draw_string(f, Vector2(-55, y0), name_text, HORIZONTAL_ALIGNMENT_CENTER, 110, 12, name_col)
+	draw_rect(Rect2(-58, y0 - 13, 116, 16), Color(0.05, 0.08, 0.12, 0.78))
+	draw_string(f, Vector2(-55, y0), name_text, HORIZONTAL_ALIGNMENT_CENTER, 110, 12, name_col)
 
-	# Seven tiny HP bars, each is one body part.
 	var slots := ["head", "left_arm", "left_leg", "torso", "core", "right_leg", "right_arm"]
-	var start_x := -30.0
-	var bar_w := 9.0
-	var bar_gap := 11.0  # bar width + gap
-		var info: Dictionary = unit.body.slot_info(str(slots[i]))
+	var bar_w := 7.5
+	var start_x := -31.5
+	for i in range(slots.size()):
+		var slot_name := str(slots[i])
+		var info: Dictionary = unit.body.slot_info(slot_name)
 		var ratio := float(info.get("ratio", 0.0))
-		var bx := start_x + float(i) * bar_gap
-		draw_rect(Rect2(bx, y0 + 4, bar_w, 5), Color(0.08, 0.09, 0.11, 0.85))
+		var bx := start_x + float(i) * 9.2
+		draw_rect(Rect2(bx, y0 + 5, bar_w, 4.5), Color(0.08, 0.09, 0.11, 0.88))
 		var hc := Color(0.36, 0.86, 0.54)
 		if ratio <= 0.0:
 			hc = Color(0.25, 0.22, 0.24)
@@ -304,7 +303,7 @@ func _draw_nameplate(s: float, downed: bool) -> void:
 			hc = Color(0.93, 0.30, 0.30)
 		elif ratio < 0.6:
 			hc = Color(0.96, 0.72, 0.25)
-		draw_rect(Rect2(bx, y0 + 4, bar_w * ratio, 5), hc)
+		draw_rect(Rect2(bx, y0 + 5, bar_w * ratio, 4.5), hc)
 
 	var status := ""
 	if downed:
@@ -320,4 +319,5 @@ func _draw_nameplate(s: float, downed: bool) -> void:
 		elif bool(unit.get("stealth")):
 			status = "潜行"
 	if status != "":
-		draw_string(f, Vector2(-60, y0 - 3), status, HORIZONTAL_ALIGNMENT_CENTER, 120, 11, Color(1.0, 0.55, 0.45))
+		draw_rect(Rect2(-62, y0 - 29, 124, 14), Color(0.30, 0.10, 0.05, 0.82))
+		draw_string(f, Vector2(-60, y0 - 18), status, HORIZONTAL_ALIGNMENT_CENTER, 120, 11, Color(1.0, 0.78, 0.62))

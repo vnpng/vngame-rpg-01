@@ -299,6 +299,24 @@ func _on_squad_hit() -> void:
 
 # --- Frame updates & camera ---
 
+func _physics_process(_delta: float) -> void:
+	if world == null:
+		return
+	world.set("player_input_vector", Vector2.ZERO)
+	world.set("player_input_actor_id", "")
+	if mode != "playing" or bool(modal.call("is_open")):
+		return
+	var gs := _gs()
+	if gs != null and float(gs.call("effective_speed")) <= 0.0:
+		return
+	var foc := get_viewport().gui_get_focus_owner()
+	if foc is LineEdit:
+		return
+	var dir := Input.get_vector("move_left", "move_right", "move_up", "move_down")
+	if dir.length_squared() > 0.01:
+		world.set("player_input_vector", dir)
+		world.set("player_input_actor_id", String(world.get("selected_unit_id")))
+
 func _process(delta: float) -> void:
 	_demo_clock += delta
 	if camera == null:
@@ -395,7 +413,9 @@ func _unhandled_input(event: InputEvent) -> void:
 			get_viewport().set_input_as_handled()
 		return
 
-	if mode != "playing" or modal.call("is_open"):
+
+func _input(event: InputEvent) -> void:
+	if mode != "playing":
 		return
 	if event is InputEventMouseButton:
 		var mb := event as InputEventMouseButton
@@ -403,7 +423,6 @@ func _unhandled_input(event: InputEvent) -> void:
 			middle_dragging = mb.pressed
 			if mb.pressed:
 				free_camera = true
-			get_viewport().set_input_as_handled()
 			return
 		if not mb.pressed:
 			return
@@ -414,8 +433,26 @@ func _unhandled_input(event: InputEvent) -> void:
 			camera_zoom = clampf(camera_zoom - 0.1, 0.65, 1.6)
 			get_viewport().set_input_as_handled()
 		elif mb.button_index in [MOUSE_BUTTON_LEFT, MOUSE_BUTTON_RIGHT]:
-			_handle_world_click(get_global_mouse_position(), mb.shift_pressed)
+			# Skip if a real interactive UI control is under the cursor (buttons, panels, tabs).
+			var hovered := get_viewport().gui_get_hovered_control()
+			if hovered != null and _is_interactive_ui(hovered):
+				return
+			if modal.call("is_open"):
+				return
+			var world_pos: Vector2 = get_viewport().get_canvas_transform().affine_inverse() * mb.position
+			_handle_world_click(world_pos, mb.shift_pressed)
 			get_viewport().set_input_as_handled()
+
+func _is_interactive_ui(c: Control) -> bool:
+	var cur: Node = c
+	while cur != null and cur is Control:
+		var ctrl := cur as Control
+		if ctrl.mouse_filter == Control.MOUSE_FILTER_STOP:
+			return true
+		if ctrl == hud or ctrl == modal:
+			break
+		cur = ctrl.get_parent()
+	return false
 
 func _handle_hotkey(event: InputEvent) -> bool:
 	var gs := _gs()
